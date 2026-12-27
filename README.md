@@ -2,17 +2,17 @@
 
 Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks. PhD roles have their own section.
 
-**How to open a role**
+**84 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level), [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+**Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
 **93 open postings from 41 employers on our board** (84 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.search)
 
 **Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Point72 (5), DV Trading (4), Jane Street (4), Transmarket Group (4). 54 postings state pay.
 
 Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New grad programs (22)](#new-grad-programs-22) · [Internships, year not stated in the title (11)](#internships-year-not-stated-in-the-title-11) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (11)](#full-time-0-2-years-11) · [PhD roles (21)](#phd-roles-21)
+
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
 ## Summer 2027 internships (17)
 
@@ -140,7 +140,7 @@ Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New gra
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
@@ -155,7 +155,7 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
 - [Summer 2027 Real Estate Internships](../../../summer-2027-real-estate-internships)
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
-- [Real Estate Finance Jobs](../../../real-estate-finance-jobs)
+- [Summer 2027 Finance Internships in New York City](../../../summer-2027-finance-internships-nyc)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
