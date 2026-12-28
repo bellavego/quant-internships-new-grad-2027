@@ -2,11 +2,19 @@
 
 Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks. PhD roles have their own section.
 
-**84 jobs on this list are free to open. No account needed.** Click a title, then Apply on its page takes you to the original posting.
+**84 jobs free to open, no account needed** Click a title, then Apply on its page opens the employer's own posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
 
-**Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new). Membership is a 7-day trial, card needed, then $17 a month.
+**Newest free jobs**
 
-**93 open postings from 41 employers on our board** (84 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.search)
+- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Maven Securities · Chicago, IL · posted Dec 23
+- [Summer 2027 Quantitative Research Internship](https://www.bellavego.com/jobs/point72-summer-2027-quantitative-research-internship-1e17854?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Point72 · New York, NY · posted Dec 18
+- [2027 Quantitative Research Intern](https://www.bellavego.com/jobs/schonfeld-2027-quantitative-research-intern-0e8238b?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Schonfeld · Greenwich, CT · posted Dec 17
+- [2027 Launchpad Quant Trading Program](https://www.bellavego.com/jobs/imc-trading-2027-launchpad-quant-trading-program-6956dd3?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · IMC Trading · Chicago, IL · posted Dec 15
+- [Trading Associate](https://www.bellavego.com/jobs/bridgewater-associates-trading-associate-e9f4995?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Bridgewater Associates · Westport, CT · posted Dec 14
+
+**Nothing on this list is members-only today.** Members see new jobs 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new). 7-day trial, card needed, then $17 a month.
+
+**93 open postings from 41 employers on our board** (84 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Point72 (5), DV Trading (4), Jane Street (4), Transmarket Group (4). 54 postings state pay.
 
