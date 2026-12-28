@@ -2,7 +2,9 @@
 
 Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks. PhD roles have their own section.
 
-**84 jobs free to open, no account needed** Click a title, then Apply on its page opens the employer's own posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
+**84 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
+
+Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New grad programs (22)](#new-grad-programs-22) · [Internships, year not stated in the title (11)](#internships-year-not-stated-in-the-title-11) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (11)](#full-time-0-2-years-11) · [PhD roles (21)](#phd-roles-21)
 
 **Newest free jobs**
 
@@ -12,13 +14,11 @@ Quant researcher and trader internships and first jobs at trading firms, hedge f
 - [2027 Launchpad Quant Trading Program](https://www.bellavego.com/jobs/imc-trading-2027-launchpad-quant-trading-program-6956dd3?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · IMC Trading · Chicago, IL · posted Dec 15
 - [Trading Associate](https://www.bellavego.com/jobs/bridgewater-associates-trading-associate-e9f4995?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Bridgewater Associates · Westport, CT · posted Dec 14
 
-**Nothing on this list is members-only today.** Members see new jobs 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new). 7-day trial, card needed, then $17 a month.
+**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new). 7-day trial, card needed, then $17 a month.
 
 **93 open postings from 41 employers on our board** (84 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Point72 (5), DV Trading (4), Jane Street (4), Transmarket Group (4). 54 postings state pay.
-
-Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New grad programs (22)](#new-grad-programs-22) · [Internships, year not stated in the title (11)](#internships-year-not-stated-in-the-title-11) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (11)](#full-time-0-2-years-11) · [PhD roles (21)](#phd-roles-21)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
@@ -167,4 +167,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.footer), a job board for finance, law and real estate. Wrong tag or a closed role? Open an issue.
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new).
