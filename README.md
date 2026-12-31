@@ -1,35 +1,37 @@
 # Quant Internships and New Grad Jobs 2027
 
-Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks. PhD roles have their own section.
+Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks.
 
-**83 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
+**83 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
-Jump to: [Summer 2027 internships (15)](#summer-2027-internships-15) · [New grad programs (20)](#new-grad-programs-20) · [Internships, year not stated in the title (12)](#internships-year-not-stated-in-the-title-12) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (13)](#full-time-0-2-years-13) · [PhD roles (21)](#phd-roles-21) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**Newest free jobs**
 
-**Closing in the next 14 days (2 jobs)**
+- [Junior Quantitative Researcher](https://www.bellavego.com/jobs/akuna-capital-junior-quantitative-researcher-f1e0435?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Akuna Capital · Chicago, IL · $150K a year · posted Dec 28
+- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Maven Securities · Chicago, IL · $150K-$190K a year · posted Dec 23
+- [Summer 2027 Quantitative Research Internship](https://www.bellavego.com/jobs/point72-summer-2027-quantitative-research-internship-1e17854?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Point72 · New York, NY · $240K-$300K yearly rate · posted Dec 18
+- [2027 Quantitative Research Intern](https://www.bellavego.com/jobs/schonfeld-2027-quantitative-research-intern-0e8238b?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Schonfeld · Greenwich, CT · $90K-$120K yearly rate · posted Dec 17
+- [Graduate Quantitative Researcher (BS/MS)](https://www.bellavego.com/jobs/imc-trading-graduate-quantitative-researcher-bs-ms-3bd43c6?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · IMC Trading · Chicago, IL · $250K a year · posted Dec 15
+
+**Closing in the next 60 days (2 jobs)**
 
 - **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-closing) · Castleton Commodities · Stamford, CT +1
 - **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-closing) · Trafigura · Houston, TX
 
-**Newest free jobs**
+Jump to: [Summer 2027 internships (15)](#summer-2027-internships-15) · [New grad programs (20)](#new-grad-programs-20) · [Internships, year not stated in the title (12)](#internships-year-not-stated-in-the-title-12) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (13)](#full-time-0-2-years-13) · [PhD roles (21)](#phd-roles-21) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
-- [Junior Quantitative Researcher](https://www.bellavego.com/jobs/akuna-capital-junior-quantitative-researcher-f1e0435?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Akuna Capital · Chicago, IL · posted Dec 28
-- [Graduate Floor Trader 2027](https://www.bellavego.com/jobs/maven-securities-graduate-floor-trader-2027-acc08e9?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Maven Securities · Chicago, IL · posted Dec 23
-- [Summer 2027 Quantitative Research Internship](https://www.bellavego.com/jobs/point72-summer-2027-quantitative-research-internship-1e17854?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Point72 · New York, NY · posted Dec 18
-- [2027 Quantitative Research Intern](https://www.bellavego.com/jobs/schonfeld-2027-quantitative-research-intern-0e8238b?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Schonfeld · Greenwich, CT · posted Dec 17
-- [Graduate Quantitative Researcher (BS/MS)](https://www.bellavego.com/jobs/imc-trading-graduate-quantitative-researcher-bs-ms-3bd43c6?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · IMC Trading · Chicago, IL · posted Dec 15
+**Closest lists:** [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
+PhD roles have their own section.
 
 **93 open postings from 43 employers on our board** (84 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Jane Street (4), Point72 (4), Transmarket Group (4), Five Rings (3). 54 postings state pay and 2 state a closing date.
 
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## Summer 2027 internships (15)
 
@@ -185,4 +187,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new).
