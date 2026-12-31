@@ -4,6 +4,8 @@ Quant researcher and trader internships and first jobs at trading firms, hedge f
 
 **84 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New grad programs (20)](#new-grad-programs-20) · [Internships, year not stated in the title (12)](#internships-year-not-stated-in-the-title-12) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (12)](#full-time-0-2-years-12) · [PhD roles (21)](#phd-roles-21) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closing in the next 14 days (2 jobs)**
@@ -19,7 +21,7 @@ Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New gra
 - [Graduate Quantitative Researcher (BS/MS)](https://www.bellavego.com/jobs/imc-trading-graduate-quantitative-researcher-bs-ms-3bd43c6?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · IMC Trading · Chicago, IL · posted Dec 15
 - [Trading Associate](https://www.bellavego.com/jobs/bridgewater-associates-trading-associate-e9f4995?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-free) · Bridgewater Associates · Westport, CT · posted Dec 14
 
-**Members can open 2 newer jobs now** (new grad programs: 1; year not stated: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
+**A free account opens 2 newer jobs now** (new grad programs: 1; year not stated: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
 
 **95 open postings from 42 employers on our board** (86 different jobs; some are posted once per office).
 
@@ -76,7 +78,7 @@ Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New gra
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Quantitative Systematic Trader - Master's: 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-master-s-2027-86195ad?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | Philadelphia, New York | Class of 2027 |  | Jun 29 | [Philadelphia](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-master-s-2027-86195ad?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply-city) · [New York](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-master-s-2027-384a54d?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply-city) |
 | [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Junior Quantitative Trader](https://www.bellavego.com/jobs/transmarket-group-junior-quantitative-trader-dfe1b94?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | Chicago, IL | Class of 2027 |  | Jun 3 | [Apply](https://www.bellavego.com/jobs/transmarket-group-junior-quantitative-trader-dfe1b94?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 
-**1 newer job in this section** opens to everyone within 3 days. Members can apply now: [see it](#new-in-the-last-3-days-2).
+**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-2).
 
 ## Internships, year not stated in the title (12)
 
@@ -147,12 +149,12 @@ Jump to: [Summer 2027 internships (17)](#summer-2027-internships-17) · [New gra
 
 ## New in the last 3 days (2)
 
-These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Junior Quantitative Researcher | Chicago, IL | Class of 2027 | [Opens Dec 31](https://www.bellavego.com/internships/2027-full-time/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [Free trial](https://www.bellavego.com/sign-up?role=f1e0435&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
-| Quantitative Researcher Intern (master's or PhD) | New York, NY | Internship | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [Free trial](https://www.bellavego.com/sign-up?role=8b0ff0c&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
+| Junior Quantitative Researcher | Chicago, IL | Class of 2027 | [Opens Dec 31](https://www.bellavego.com/internships/2027-full-time/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=f1e0435&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
+| Quantitative Researcher Intern (master's or PhD) | New York, NY | Internship | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=8b0ff0c&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
 
 ## How to read this list
 
@@ -166,7 +168,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.trial). Free with a Google account, no card.
 
 ## Related lists
 
