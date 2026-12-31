@@ -2,7 +2,7 @@
 
 Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks. PhD roles have their own section.
 
-**83 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
+**83 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
