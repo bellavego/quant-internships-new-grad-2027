@@ -2,9 +2,9 @@
 
 Quant researcher and trader internships and first jobs at trading firms, hedge funds and banks.
 
-**84 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
+**83 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer/quant?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account).** Free account with Google, no card. You need it to apply.
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
 **Newest free jobs**
 
@@ -19,7 +19,7 @@ Quant researcher and trader internships and first jobs at trading firms, hedge f
 - **Jan 3** · [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-closing) · Castleton Commodities · Stamford, CT +1
 - **Jan 11** · [US Trader Opportunity](https://www.bellavego.com/jobs/trafigura-us-trader-opportunity-c5c7bf1?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.top-closing) · Trafigura · Houston, TX
 
-Jump to: [Summer 2027 internships (15)](#summer-2027-internships-15) · [New grad programs (20)](#new-grad-programs-20) · [Internships, year not stated in the title (13)](#internships-year-not-stated-in-the-title-13) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (13)](#full-time-0-2-years-13) · [PhD roles (21)](#phd-roles-21)
+Jump to: [Summer 2027 internships (15)](#summer-2027-internships-15) · [New grad programs (20)](#new-grad-programs-20) · [Internships, year not stated in the title (13)](#internships-year-not-stated-in-the-title-13) · [Summer 2028 internships (2)](#summer-2028-internships-2) · [Full-time, 0-2 years (12)](#full-time-0-2-years-12) · [PhD roles (21)](#phd-roles-21) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closest lists:** [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -97,7 +97,9 @@ PhD roles have their own section.
 | Castleton Commodities | [Commodities Trading Summer Analyst Internship Program (Summer 2028 Internship)](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) · **closes Jan 3** | Stamford, CT +1 |  | Dec 3 | [Apply](https://www.bellavego.com/jobs/castleton-commodities-commodities-trading-summer-analyst-internship-program-summer-2028-inte-852dd3c?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 | [Barclays](https://www.bellavego.com/firms/barclays/2028-summer?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Markets Quantitative Analyst Summer Internship Program 2028 New York](https://www.bellavego.com/jobs/barclays-markets-quantitative-analyst-summer-internship-program-2028-new-york-ef65072?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | New York, NY | $110K | Nov 23 | [Apply](https://www.bellavego.com/jobs/barclays-markets-quantitative-analyst-summer-internship-program-2028-new-york-ef65072?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 
-## Full-time, 0-2 years (13)
+**1 newer job in this section** opens to everyone within 3 days. With a free account you can apply now: [see it](#new-in-the-last-3-days-2).
+
+## Full-time, 0-2 years (12)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -113,7 +115,6 @@ PhD roles have their own section.
 | Chicago Trading Company | [Options Trader - Asia Hours](https://www.bellavego.com/jobs/chicago-trading-company-options-trader-asia-hours-20e01a3?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | Remote | 1+ yr | $225K-$250K | Dec 11 | [Apply](https://www.bellavego.com/jobs/chicago-trading-company-options-trader-asia-hours-20e01a3?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 | Da Vinci Derivatives | [Graduate Quant](https://www.bellavego.com/jobs/da-vinci-derivatives-graduate-quant-0a42214?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | Miami, FL | 0-2 yrs (est.) |  | Dec 9 | [Apply](https://www.bellavego.com/jobs/da-vinci-derivatives-graduate-quant-0a42214?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 | [Belvedere Trading](https://www.bellavego.com/firms/belvedere-trading?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [ETF Night Trader](https://www.bellavego.com/jobs/belvedere-trading-etf-night-trader-8c794d1?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | New York, NY | 1+ yr |  | Dec 4 | [Apply](https://www.bellavego.com/jobs/belvedere-trading-etf-night-trader-8c794d1?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
-| [BlackRock](https://www.bellavego.com/firms/blackrock?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Associate, Credit Trader -](https://www.bellavego.com/jobs/blackrock-associate-credit-trader-4c0175e?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | San Francisco, CA | None required | $155K | Nov 25 | [Apply](https://www.bellavego.com/jobs/blackrock-associate-credit-trader-4c0175e?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 
 ## PhD roles (21)
 
@@ -141,11 +142,20 @@ PhD roles have their own section.
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Quantitative Systematic Trader - PhD: 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-phd-2027-093f438?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | Philadelphia, New York | Class of 2027 |  | Jun 29 | [Philadelphia](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-phd-2027-093f438?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply-city) · [New York](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trader-phd-2027-eab156d?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply-city) |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.firm) | [Quantitative Systematic Trading Internship - PhD: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.role) | New York, NY | Summer 2027 |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.apply) |
 
+## New in the last 3 days (2)
+
+These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
+
+| Role | Location | Level | Link |
+|---|---|---|---|
+| 2028 Institutional Equity Derivatives Trading & Structuring Summer Analyst Program (New York) | New York, NY | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=e7a2b4c&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
+| Quantitative Researcher (Math PhD) | Chicago, IL +4 | New grad | [Opens Jan 3](https://www.bellavego.com/finance/entry-level/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=c9b3b2a&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
+
 ## This list in numbers
 
-**93 open postings from 43 employers on our board** (84 different jobs; some are posted once per office).
+**94 open postings from 43 employers on our board** (85 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Jane Street (4), Point72 (4), Transmarket Group (4), Five Rings (3). 58 postings state pay and 2 state a closing date.
+**Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Jane Street (4), Point72 (4), Transmarket Group (4), Five Rings (3). 57 postings state pay and 2 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
