@@ -23,15 +23,9 @@ Jump to: [Summer 2027 internships (15)](#summer-2027-internships-15) · [New gra
 
 **Closest lists:** [Quant Jobs, Trading Jobs and Hedge Fund Jobs](https://github.com/bellavego/quant-trading-hedge-fund-jobs) · [Summer 2027 Sales and Trading and Hedge Fund Internships](https://github.com/bellavego/summer-2027-sales-and-trading-internships) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-PhD roles have their own section.
-
-**93 open postings from 43 employers on our board** (84 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Jane Street (4), Point72 (4), Transmarket Group (4), Five Rings (3). 54 postings state pay and 2 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+PhD roles have their own section.
 
 ## Summer 2027 internships (15)
 
@@ -155,6 +149,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Role | Location | Link |
 |---|---|---|
 | Quantitative Researcher Intern (master's or PhD) | New York, NY | [Opens Jan 1](https://www.bellavego.com/finance/entry-level/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked) · [See it free](https://www.bellavego.com/sign-up?role=8b0ff0c&utm_source=github&utm_medium=list&utm_campaign=quant-internships-new-grad-2027&utm_content=quant-internships-new-grad-2027.locked-trial) |
+
+## This list in numbers
+
+**93 open postings from 43 employers on our board** (84 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** IMC Trading (9), Susquehanna International Group (8), Jane Street (4), Point72 (4), Transmarket Group (4), Five Rings (3). 54 postings state pay and 2 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/quant-internships-new-grad-2027/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
